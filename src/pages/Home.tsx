@@ -5,6 +5,7 @@ import { ArrowRight, Shield, Users, Scale, TrendingUp, BookOpen, Calendar, Clock
 import { useState, useEffect } from "react";
 import { supabase } from "@/lib/supabaseClient";
 import { caminhoDoArtigo } from "@/lib/artigos";
+import FaixaDeFestas from "@/components/FaixaDeFestas";
 import heroBackground from "@/assets/hero-background.jpg";
 import officeMeeting from "@/assets/office-meeting.jpg";
 
@@ -78,15 +79,17 @@ const Home = () => {
       </Helmet>
 
       <div className="min-h-screen">
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <section className="relative min-h-screen flex flex-col overflow-hidden">
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{ backgroundImage: `url(${heroBackground})` }}
           >
             <div className="absolute inset-0 bg-hero-gradient opacity-90"></div>
           </div>
-          
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+          <FaixaDeFestas />
+
+          <div className="relative z-10 w-full max-w-7xl m-auto px-4 sm:px-6 lg:px-8 text-center peer-data-[faixa]:pt-6 peer-data-[faixa]:pb-36">
             <div className="mb-8">
               <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
                 Nigro Franciscatto

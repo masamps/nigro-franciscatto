@@ -11,7 +11,6 @@ import Home from "./pages/Home";
 import ScrollToTop from "./components/ScrollToTop";
 import PageTracker from "./components/PageTracker";
 import WhatsAppButton from "./components/WhatsAppButton";
-import AlertaGolpe from "./components/AlertaGolpe";
 
 // A home vem no pacote principal (é por onde a maioria chega). As outras
 // páginas, e principalmente o painel, só são baixadas quando abertas.
@@ -63,7 +62,6 @@ const Site = () => {
 
       {!noPainel && <Footer />}
       {!noPainel && <WhatsAppButton />}
-      {!noPainel && <AlertaGolpe />}
     </>
   );
 };
